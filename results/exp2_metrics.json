@@ -1,0 +1,65 @@
+{
+  "accuracy": 0.9802690582959641,
+  "precision": 0.9440559440559441,
+  "recall": 0.9060402684563759,
+  "f1": 0.9246575342465754,
+  "confusion_matrix": [
+    [
+      958,
+      8
+    ],
+    [
+      14,
+      135
+    ]
+  ],
+  "report": {
+    "Ham": {
+      "precision": 0.98559670781893,
+      "recall": 0.9917184265010351,
+      "f1-score": 0.9886480908152735,
+      "support": 966.0
+    },
+    "Spam": {
+      "precision": 0.9440559440559441,
+      "recall": 0.9060402684563759,
+      "f1-score": 0.9246575342465754,
+      "support": 149.0
+    },
+    "accuracy": 0.9802690582959641,
+    "macro avg": {
+      "precision": 0.964826325937437,
+      "recall": 0.9488793474787055,
+      "f1-score": 0.9566528125309244,
+      "support": 1115.0
+    },
+    "weighted avg": {
+      "precision": 0.9800455205537416,
+      "recall": 0.9802690582959641,
+      "f1-score": 0.9800968863948823,
+      "support": 1115.0
+    }
+  },
+  "class_counts": {
+    "ham": 4825,
+    "spam": 747
+  },
+  "new_messages": [
+    [
+      "Congratulations! You have won a FREE iPhone. Click here to claim your prize now!",
+      0.9991734623908997
+    ],
+    [
+      "Hey, are we still meeting for lunch tomorrow at 1?",
+      3.0685841920785606e-06
+    ],
+    [
+      "URGENT! Your account has been suspended. Call 0800-123-456 to verify.",
+      0.9909762144088745
+    ],
+    [
+      "Can you send me the notes from today's lecture?",
+      0.00011486851144582033
+    ]
+  ]
+}
